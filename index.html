@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RÊVE IA – Empire Digital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Inter, sans-serif;background:black;color:white;overflow-x:hidden}
+    .bg{position:fixed;inset:0;background:linear-gradient(270deg,#00f5ff,#7f00ff,#ff00cc);background-size:600% 600%;animation:bg 20s ease infinite;z-index:-2}
+    @keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+    header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:3rem}
+    h1{font-family:Orbitron;font-size:clamp(3rem,6vw,5rem);text-shadow:0 0 40px cyan}
+    h2{font-family:Orbitron;margin-bottom:1rem}
+    p{opacity:.9;max-width:800px}
+    .btn{margin-top:2rem;padding:1rem 3rem;border-radius:50px;border:none;font-size:1.1rem;font-weight:bold;background:linear-gradient(90deg,#00f5ff,#ff00cc);cursor:pointer}
+    section{padding:6rem 2rem;max-width:1200px;margin:auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}
+    .card{background:rgba(255,255,255,.08);backdrop-filter:blur(15px);padding:2rem;border-radius:25px}
+    .price{font-size:2rem;color:#00f5ff}
+    footer{text-align:center;padding:3rem;opacity:.6}
+  </style>
+</head>
+<body>
+<div class="bg"></div>
+
+<header>
+  <h1>RÊVE IA</h1>
+  <p>La plateforme ultime pour créer des revenus automatisés grâce à l'intelligence artificielle. Tu ne regardes pas le futur. Tu entres dedans.</p>
+  <button class="btn">Accéder à l’Empire IA</button>
+</header>
+
+<section>
+  <h2>E-BOOK OFFICIEL</h2>
+  <p><strong>Le Code Secret de l’IA</strong> – Le guide complet pour transformer l’IA en machine à revenus, même en partant de zéro.</p>
+  <div class="grid">
+    <div class="card"><h3>📘 Contenu</h3><p>Business IA, automatisation, prompts secrets, plan 30 jours.</p></div>
+    <div class="card"><h3>🔥 Résultat</h3><p>Clarté, stratégie, systèmes automatisés.</p></div>
+    <div class="card"><h3>⚡ Accès</h3><p>PDF immédiat après paiement.</p></div>
+  </div>
+  <p class="price">29€</p>
+  <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+  <input type="hidden" name="cmd" value="_xclick">
+  <input type="hidden" name="business" value="pepote91s@gmail.com">
+  <input type="hidden" name="item_name" value="E-book Le Code Secret de l’IA">
+  <input type="hidden" name="amount" value="29.00">
+  <input type="hidden" name="currency_code" value="EUR">
+  <input type="submit" value="Acheter maintenant (PayPal)" class="btn">
+</form>
+</section>
+
+<section>
+  <h2>PROMPTS IA PREMIUM</h2>
+  <div class="grid">
+    <div class="card"><h3>Starter</h3><p>20 prompts</p><p class="price">19€</p></div>
+    <div class="card"><h3>Pro</h3><p>60 prompts</p><p class="price">49€</p></div>
+    <div class="card"><h3>Master</h3><p>120 prompts</p><p class="price">99€</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>PROMPTS MAGIQUES</h2>
+  <div class="card">
+    <p><strong>Image IA :</strong> Intelligence artificielle divine, cerveau lumineux, cyberpunk, énergie bleue et violette, ultra-réaliste 8K.</p>
+    <p><strong>Business :</strong> Agis comme un expert mondial IA et crée un système de revenus automatisé étape par étape.</p>
+  </div>
+</section>
+
+<section>
+  <h2>À PROPOS</h2>
+  <p>RÊVE IA est né d’une vision : permettre à n’importe qui d’utiliser l’IA pour créer liberté, revenus et futur. Ce site est une porte. À toi de l’ouvrir.</p>
+</section>
+
+<footer>
+© 2026 RÊVE IA – Empire Digital
+</footer>
+</body>
+</html>
